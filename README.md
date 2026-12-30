@@ -53,14 +53,13 @@ You need a server with Docker, a domain or subdomain pointing to it, and account
 
 ## What was tested
 
-These checks were run on the Indonesian-language version of the workflow:
+These checks were run over WhatsApp with the English-language workflow:
 
-- A customer message gets a reply on WhatsApp.
+- A customer message gets a reply in English.
+- A question about opening hours is answered from a knowledge base written in Indonesian.
 - The bot remembers a name given earlier in the chat.
+- An out-of-scope question gets a "cannot answer" reply and triggers a support alert.
 - With the AI model deliberately broken, the customer gets the fallback message and support is alerted.
-- An out-of-scope question triggers a support alert, and a greeting does not.
-
-The workflow file here has the prompts and messages translated into English. The English version has not yet been tested end to end.
 
 ## Limitations
 
