@@ -3,6 +3,7 @@
 A demo project: a WhatsApp chatbot that answers customer questions from a knowledge base and alerts a support person when it cannot. It runs on a self-hosted server.
 
 Workflow file: [`WhatsApp-AI-Customer-Support.json`](WhatsApp-AI-Customer-Support.json)
+Demo video: [Watch on YouTube](https://youtube.com/shorts/eemGdjw_u40)
 
 ## Problem
 
